@@ -137,10 +137,6 @@ http://localhost:5173
 4. **Emergency Rerouting (`/emergency`)**: Select *Government General Hospital*, click **Calculate Safe Route**.
 5. **Compare Routes**: Observe the red normal route cutting through flood blockage vs the green AI Safe Route detour.
 6. **Start Live Navigation**: Click **🚑 Start Safe Navigation** to launch the turn-by-turn simulated GPS HUD!
-7. **Analytics (`/disaster-dashboard`)**: View live category charts and export incident reports as JSON.
-
----
-
-## 8. License
+7. **Analytics (`/disaster-dashboard`)**: View live category charts and export incident reports as JSON
 
 Developed for disaster management research and emergency response innovation.
